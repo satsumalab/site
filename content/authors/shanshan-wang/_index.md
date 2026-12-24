@@ -9,7 +9,7 @@ interests:
 social:
   - icon: envelope
     icon_pack: fas
-    link: 'shanshan.wang.23@ucl.ac.uk'
+    link: 'mailto:shanshan.wang.23@ucl.ac.uk'
   - icon: github
     icon_pack: fab
     link: 'https://github.com/SamanthaWang0117'
